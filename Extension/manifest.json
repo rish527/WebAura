@@ -1,0 +1,32 @@
+{
+    "name":"Web Aura",
+    "description":"Monitoring extension",
+    "version":"1.0",
+    "manifest_version": 3,
+    "permissions": [
+        "storage", 
+        "tabs", 
+        "activeTab", 
+        "scripting", 
+        "idle", 
+        "alarms", 
+        "notifications"
+    ],
+    "background": {
+        "service_worker": "background4.js"
+    },
+    "icons": {
+        "16": "logo.png",
+        "32": "logo.png",
+        "48": "logo.png",
+        "128": "logo.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "logo.png",
+            "32": "logo.png",
+            "48": "logo.png"
+        }
+    }
+}
